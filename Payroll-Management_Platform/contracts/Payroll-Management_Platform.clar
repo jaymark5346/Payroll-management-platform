@@ -244,7 +244,6 @@
     (asserts! (get is-active employee) err-unauthorized)
     (asserts! (>= (var-get contract-balance) net-pay) err-insufficient-funds)
     (asserts! (is-none (map-get? payroll-history { employee-id: employee-id, pay-period: pay-period })) err-already-exists)
-    
     ;; Record payroll entry
     (map-set payroll-history 
       { employee-id: employee-id, pay-period: pay-period }
