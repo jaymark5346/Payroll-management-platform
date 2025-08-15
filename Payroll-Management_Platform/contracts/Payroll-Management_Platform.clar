@@ -290,7 +290,6 @@
     (try! (as-contract (stx-transfer? amount tx-sender contract-owner)))
     (var-set contract-balance (- (var-get contract-balance) amount))
     (ok true)))
-
 ;; Get employee's payroll history
 (define-read-only (get-employee-payroll-history (employee-id uint) (pay-periods (list 12 uint)))
   (map get-payroll-for-period 
