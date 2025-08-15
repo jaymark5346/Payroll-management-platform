@@ -82,7 +82,6 @@
   (begin
     (var-set current-timestamp (+ (var-get current-timestamp) u1))
     (var-get current-timestamp)))
-
 ;; Get contract balance
 (define-read-only (get-contract-balance)
   (var-get contract-balance))
