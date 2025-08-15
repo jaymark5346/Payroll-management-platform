@@ -92,7 +92,6 @@
     social-security-rate: (var-get social-security-rate),
     medicare-rate: (var-get medicare-rate)
   })
-
 ;; Calculate net pay after taxes
 (define-read-only (calculate-net-pay (gross-pay uint))
   (let 
