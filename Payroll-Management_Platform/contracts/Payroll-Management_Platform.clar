@@ -131,7 +131,6 @@
   (begin
     (asserts! (is-eq tx-sender contract-owner) err-owner-only)
     (ok (map-delete company-admins { admin-address: admin-address }))))
-
 ;; Add employee (only admins can do this)
 (define-public (add-employee 
   (wallet-address principal) 
