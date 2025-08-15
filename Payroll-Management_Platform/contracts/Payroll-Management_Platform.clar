@@ -177,7 +177,6 @@
       { employee-id: employee-id }
       (merge employee { salary: new-salary }))
     (ok true)))
-
 ;; Deactivate employee (only admins)
 (define-public (deactivate-employee (employee-id uint))
   (let 
