@@ -268,7 +268,6 @@
       net-pay: net-pay,
       payment-date: payment-time
     })))
-
 ;; Process payroll for multiple employees (batch processing)
 (define-public (batch-process-payroll (employee-ids (list 50 uint)) (pay-period uint))
   (begin
