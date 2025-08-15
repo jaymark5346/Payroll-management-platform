@@ -257,7 +257,6 @@
         payment-date: payment-time,
         is-paid: true
       })
-    
     ;; Transfer payment to employee
     (try! (as-contract (stx-transfer? net-pay tx-sender employee-wallet)))
     (var-set contract-balance (- (var-get contract-balance) net-pay))
