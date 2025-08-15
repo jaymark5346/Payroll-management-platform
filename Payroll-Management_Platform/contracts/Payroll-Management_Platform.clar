@@ -202,7 +202,6 @@
       { employee-id: employee-id }
       (merge employee { is-active: true }))
     (ok true)))
-
 ;; Update tax rates (only contract owner)
 (define-public (update-tax-rates 
   (federal uint) 
